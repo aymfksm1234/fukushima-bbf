@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+
+:root {
+  --berry-deep: #2D1B69;
+  --berry-purple: #5B21B6;
+  --berry-mid: #7C3AED;
+  --berry-light: #A78BFA;
+  --berry-lavender: #EDE9FE;
+  --berry-bg: #F5F3FF;
+  --like-green: #10B981;
+  --nope-red: #EF4444;
+  --text-dark: #1E1B4B;
+  --text-muted: #6B7280;
+  --white: #FFFFFF;
+  --radius: 24px;
+  --shadow: 0 8px 32px rgba(91, 33, 182, 0.15);
+  --shadow-lg: 0 20px 60px rgba(91, 33, 182, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--berry-bg);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  overflow: hidden;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
